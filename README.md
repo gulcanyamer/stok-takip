@@ -2,6 +2,15 @@
 
 A small Django web app for tracking products and stock levels. Products are managed from the Django admin panel and listed on a page with search and category filtering.
 
+## Screenshots
+**Product list** (search, category filter, stock status)
+
+![Product list](screenshots/product-list.jpg)
+
+**Admin panel** (search and category filter)
+
+![Admin panel](screenshots/admin-panel.jpg)
+
 ## Features
 - **Product model:** name, category, price, stock quantity, created/updated timestamps
 - **Admin panel:** add and edit products, search by name or category, filter by category, sorted by last update
